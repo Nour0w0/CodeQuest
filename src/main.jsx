@@ -7,7 +7,7 @@ import { UserProgressProvider } from './context/UserProgressContext';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/CodeQuest">
       <UserProgressProvider>
         <App />
       </UserProgressProvider>
